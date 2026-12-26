@@ -1,11 +1,21 @@
 ### Hi, I'm Nikolai Chupakhin 👋
-Java developer with 5 years experience in Energy Tech, HR Tech and IoT domains.
+Java developer with 5 years of experience in Energy Tech, HR Tech and IoT domains.
 
 #### 🛠 Tech stack
 * Java/JavaScript languages
 * PostgreSQL, Cassandra
 * Spring Boot, Spring Data JPA, Spring Security
 * ReactJS
+
+### 🚀 Open Source Projects
+
+Check out my [Obsidian](https://obsidian.md/) plugins:
+
+- [Hackertube](https://github.com/chupaniko/obsidian-hackertube) — A personalized YouTube Shorts and TikTok feed for language learning.
+- [Progress Tools](https://github.com/chupaniko/obsidian-progress-tools) — Track your progress through books, courses, and videos.
+- [YouTube in Safari](https://github.com/chupaniko/obsidian-youtube-safari) — Open YouTube links in Safari on iOS while preserving timestamps.
+- [Spaced Repetition Pronunciation](https://github.com/chupaniko/obsidian-spaced-repetition-pronunciation) — Listen to English pronunciation while reviewing flashcards.
+- [Shortcuts Recorder](https://github.com/chupaniko/obsidian-shortcuts-recorder-plugin) — Record keyboard shortcuts directly in your notes.
 
 <!--<h3><a href="https://drive.google.com/file/d/1YIUcKIC2v-icLHeYbSTpTRRxKqngg3Y-/view?usp=sharing">My resume in PDF (RU)</a></h3>-->
 
