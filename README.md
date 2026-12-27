@@ -7,7 +7,7 @@ Java developer with 5 years of experience in Energy Tech, HR Tech and IoT domain
 * Spring Boot, Spring Data JPA, Spring Security
 * ReactJS
 
-### 🚀 Open Source Projects
+#### 🚀 Open Source Projects
 
 Check out my [Obsidian](https://obsidian.md/) plugins:
 
